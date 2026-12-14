@@ -1,0 +1,86 @@
+=== Run of: SLCandNYC.py ===
+Started: 2026-12-13T18:48:37
+------------------------------------------------------------
+
+================================================================================
+LOCATION 1
+================================================================================
+Coordinates: 40.7462158203125°N 111.9053955078125°W
+Elevation: 1302.0 m asl
+Timezone difference to GMT+0: 0s
+
+Current time: 1797212700
+Current temperature_2m: 25.089799880981445
+Current relative_humidity_2m: 67.0
+Current apparent_temperature: 17.604093551635742
+Current is_day: 0.0
+Current precipitation: 0.0
+Current rain: 0.0
+Current showers: 0.0
+Current weather_code: 2.0
+Current snowfall: 0.0
+Current cloud_cover: 74.0
+Current pressure_msl: 1028.4000244140625
+Current surface_pressure: 874.052490234375
+Current wind_gusts_10m: 4.25029993057251
+Current wind_direction_10m: 96.55661010742188
+Current wind_speed_10m: 4.179060459136963
+
+Minutely15 data
+                       date  temperature_2m  relative_humidity_2m  dew_point_2m  precipitation  apparent_temperature  direct_radiation  snowfall_height  snowfall  rain  wind_speed_10m  wind_direction_10m  wind_gusts_10m  is_day
+0 2026-12-14 00:45:00+00:00       26.619801                  66.0     16.787323            0.0             19.291838               0.0              NaN       0.0   0.0        4.032809           84.212219          4.0266     0.0
+1 2026-12-14 01:00:00+00:00       26.169800                  68.0     17.047626            0.0             18.711655               0.0              NaN       0.0   0.0        4.395008           95.776062          4.4740     0.0
+2 2026-12-14 01:15:00+00:00       25.809799                  68.0     16.702675            0.0             18.264412               0.0              NaN       0.0   0.0        4.529580          101.257385          4.9214     0.0
+3 2026-12-14 01:30:00+00:00       25.359800                  68.0     16.271469            0.0             17.986839               0.0              NaN       0.0   0.0        4.032809          100.472565          4.4740     0.0
+4 2026-12-14 01:45:00+00:00       25.089800                  67.0     15.671675            0.0             17.604094               0.0              NaN       0.0   0.0        4.179060           96.556610          4.2503     0.0
+5 2026-12-14 02:00:00+00:00       24.819799                  66.0     15.068148            0.0             17.418079               0.0              NaN       0.0   0.0        3.861661           91.040344          4.0266     0.0
+6 2026-12-14 02:15:00+00:00       24.819799                  65.0     14.718248            0.0             17.411646               0.0              NaN       0.0   0.0        3.809474           84.398834          4.0266     0.0
+7 2026-12-14 02:30:00+00:00       24.819799                  65.0     14.718248            0.0             17.644985               0.0              NaN       0.0   0.0        3.257121           96.977905          3.5792     0.0
+
+Hourly data
+                       date  temperature_2m  relative_humidity_2m  dew_point_2m  precipitation  precipitation_probability  surface_pressure  wind_speed_10m  wind_direction_10m  temperature_80m  soil_temperature_0cm  soil_moisture_0_to_1cm  uv_index  is_day  sunshine_duration  freezing_level_height  rain  snowfall  showers  snow_depth     visibility
+0 2026-12-14 00:00:00+00:00       27.969799                  57.0     14.692822            0.0                        1.0        875.219788        2.730607          116.024536        27.253399             31.575199                   0.420       0.2     1.0         3208.99585            2887.139160   0.0       0.0      0.0         0.0  105314.960938
+1 2026-12-14 01:00:00+00:00       26.169800                  68.0     17.047626            0.0                        2.0        875.129028        4.395008           95.776062        26.533400             30.765200                   0.418       0.0     0.0            0.00000            2230.971191   0.0       0.0      0.0         0.0  116141.734375
+
+================================================================================
+LOCATION 2
+================================================================================
+Coordinates: 40.71033477783203°N 73.99308013916016°W
+Elevation: 32.0 m asl
+Timezone difference to GMT+0: 0s
+
+Current time: 1797212700
+Current temperature_2m: 49.42580032348633
+Current relative_humidity_2m: 74.0
+Current apparent_temperature: 44.692481994628906
+Current is_day: 0.0
+Current precipitation: 0.0
+Current rain: 0.0
+Current showers: 0.0
+Current weather_code: 3.0
+Current snowfall: 0.0
+Current cloud_cover: 100.0
+Current pressure_msl: 1028.4000244140625
+Current surface_pressure: 1024.4342041015625
+Current wind_gusts_10m: 12.974600791931152
+Current wind_direction_10m: 194.6334228515625
+Current wind_speed_10m: 6.263599872589111
+
+Minutely15 data
+                       date  temperature_2m  relative_humidity_2m  dew_point_2m  precipitation  apparent_temperature  direct_radiation  snowfall_height  snowfall  rain  wind_speed_10m  wind_direction_10m  wind_gusts_10m  is_day
+0 2026-12-14 00:45:00+00:00       49.785801                  66.0     38.884052            0.0             43.760757               0.0              NaN       0.0   0.0        8.056306          196.224487       14.987900     0.0
+1 2026-12-14 01:00:00+00:00       49.335800                  68.0     39.219658            0.0             43.567337               0.0              NaN       0.0   0.0        7.605800          194.633423       13.198300     0.0
+2 2026-12-14 01:15:00+00:00       50.505798                  70.0     41.086571            0.0             45.114815               0.0              NaN       0.0   0.0        7.618948          191.267029       13.869399     0.0
+3 2026-12-14 01:30:00+00:00       50.325802                  72.0     41.643139            0.0             44.858578               0.0              NaN       0.0   0.0        8.081114          189.869873       14.093101     0.0
+4 2026-12-14 01:45:00+00:00       49.425800                  74.0     41.485828            0.0             44.692482               0.0              NaN       0.0   0.0        6.263600          194.633423       12.974601     0.0
+5 2026-12-14 02:00:00+00:00       48.795799                  76.0     41.567749            0.0             44.440422               0.0              NaN       0.0   0.0        5.410581          187.508484       12.527200     0.0
+6 2026-12-14 02:15:00+00:00       47.985802                  78.0     41.455200            0.0             43.887199               0.0              NaN       0.0   0.0        4.745393          186.503418       11.856100     0.0
+7 2026-12-14 02:30:00+00:00       47.445801                  80.0     41.585930            0.0             43.452484               0.0              NaN       0.0   0.0        4.562603          183.323486       11.632400     0.0
+
+Hourly data
+                       date  temperature_2m  relative_humidity_2m  dew_point_2m  precipitation  precipitation_probability  surface_pressure  wind_speed_10m  wind_direction_10m  temperature_80m  soil_temperature_0cm  soil_moisture_0_to_1cm  uv_index  is_day  sunshine_duration  freezing_level_height  rain  snowfall  showers  snow_depth    visibility
+0 2026-12-14 00:00:00+00:00       50.685799                  60.0     37.304665            0.0                        1.0       1024.244507        6.770391          187.038818        50.634499             49.789402                    0.28       0.0     0.0                0.0            9580.052734   0.0       0.0      0.0         0.0  87926.507812
+1 2026-12-14 01:00:00+00:00       49.335800                  68.0     39.219658            0.0                        1.0       1024.632812        7.605800          194.633423        50.274498             48.709400                    0.28       0.0     0.0                0.0            9645.668945   0.0       0.0      0.0         0.0  83661.414062
+------------------------------------------------------------
+Finished: 2026-12-13T18:48:44
+Exit code: 0

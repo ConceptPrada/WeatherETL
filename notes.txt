@@ -1,0 +1,10 @@
+pip freeze > requirements.txt
+
+pip install -r requirements.txt
+
+Compare-Object (Get-Content .\output.txt) (Get-Content .\output2.txt)
+
+
+git diff --no-index .\output.txt .\output2.txt
+
+ python .\run_and_write.py .\SLCandNYC.py output2.txt        

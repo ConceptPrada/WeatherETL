@@ -1,11 +1,16 @@
 import psycopg2
+import os
+from dotenv import load_dotenv
+
+load_dotenv()
+
 
 conn = psycopg2.connect(
-    host="localhost",        # or 127.0.0.1
-    port=5432,               # the HOST port from `docker ps`
-    dbname="mydb",
-    user="myuser",
-    password="mysecretpassword",
+    host=os.getenv("DB_HOST"),
+    port=int(os.getenv("DB_PORT", 5432)),
+    dbname=os.getenv("DB_NAME"),
+    user=os.getenv("DB_USER"),
+    password=os.getenv("DB_PASSWORD"),
 )
 
 cur = conn.cursor()

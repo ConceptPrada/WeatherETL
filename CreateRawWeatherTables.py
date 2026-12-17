@@ -1,15 +1,23 @@
 import os
 import psycopg
+from dotenv import load_dotenv
+
+load_dotenv()
+
 
 # Connection settings matching your Docker container (override with env vars if needed)
-DB_HOST = os.getenv("POSTGRES_HOST", "localhost")
-DB_PORT = os.getenv("POSTGRES_PORT", "5432")
-DB_NAME = os.getenv("POSTGRES_DB", "postgres")
-DB_USER = os.getenv("POSTGRES_USER", "postgres")
-DB_PASS = os.getenv("POSTGRES_PASSWORD", "postgres")
+conn = psycopg2.connect(
+    host=os.getenv("DB_HOST"),
+    port=int(os.getenv("DB_PORT", 5432)),
+    dbname=os.getenv("DB_NAME"),
+    user=os.getenv("DB_USER"),
+    password=os.getenv("DB_PASSWORD"),
+)
 
 DDL = """
-CREATE TABLE IF NOT EXISTS weather_raw_ingest (
+DROP TABLE IF EXISTS weather_raw_ingest;
+
+CREATE TABLE weather_raw_ingest (
     id              BIGSERIAL PRIMARY KEY,
     city            TEXT NOT NULL,
     latitude        DOUBLE PRECISION NOT NULL,
@@ -20,11 +28,11 @@ CREATE TABLE IF NOT EXISTS weather_raw_ingest (
 );
 
 -- Fast lookups by city and time
-CREATE INDEX IF NOT EXISTS idx_weather_raw_city_fetched
+CREATE INDEX idx_weather_raw_city_fetched
     ON weather_raw_ingest (city, fetched_at DESC);
 
 -- Prevent inserting duplicate pulls for the exact same observation timestamp
-CREATE UNIQUE INDEX IF NOT EXISTS idx_weather_raw_dedup
+CREATE UNIQUE INDEX idx_weather_raw_dedup
     ON weather_raw_ingest (city, current_time);
 """
 
@@ -32,11 +40,11 @@ CREATE UNIQUE INDEX IF NOT EXISTS idx_weather_raw_dedup
 def init_db() -> None:
     conninfo = f"host={DB_HOST} port={DB_PORT} dbname={DB_NAME} user={DB_USER} password={DB_PASS}"
 
-    # Using a context manager automatically commits on success and rolls back on error
+    # Automatically commits on success and rolls back on error
     with psycopg.connect(conninfo) as conn:
         with conn.cursor() as cur:
             cur.execute(DDL)
-        print("Schema created and committed successfully.")
+        print("Table dropped (if it existed), recreated, and committed successfully.")
 
 
 if __name__ == "__main__":

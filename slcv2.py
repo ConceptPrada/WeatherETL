@@ -28,7 +28,7 @@ params = {
     "past_days": 1,
     "forecast_days": 1,
     "wind_speed_unit": "mph",
-    "timezone": "America/Denver,America/New_York",
+    "timezone": "GMT",
     "temperature_unit": "fahrenheit",
     "precipitation_unit": "inch",
     "forecast_hours": 1,

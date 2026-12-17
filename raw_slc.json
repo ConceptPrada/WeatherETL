@@ -1,10 +1,10 @@
 {
   "latitude": 40.746216,
   "longitude": -111.905396,
-  "generationtime_ms": 1.7752647399902344,
-  "utc_offset_seconds": -25200,
-  "timezone": "America/Denver",
-  "timezone_abbreviation": "GMT-7",
+  "generationtime_ms": 2.080678939819336,
+  "utc_offset_seconds": 0,
+  "timezone": "GMT",
+  "timezone_abbreviation": "GMT",
   "elevation": 1302.0,
   "current_units": {
     "time": "iso8601",
@@ -26,23 +26,23 @@
     "wind_speed_10m": "mp/h"
   },
   "current": {
-    "time": "2026-12-13T19:00",
+    "time": "2026-12-16T21:15",
     "interval": 900,
-    "temperature_2m": 24.8,
-    "relative_humidity_2m": 49,
-    "apparent_temperature": 16.9,
-    "is_day": 0,
+    "temperature_2m": 32.6,
+    "relative_humidity_2m": 75,
+    "apparent_temperature": 26.6,
+    "is_day": 1,
     "precipitation": 0.0,
     "rain": 0.0,
     "showers": 0.0,
-    "weather_code": 1,
+    "weather_code": 0,
     "snowfall": 0.0,
-    "cloud_cover": 29,
-    "pressure_msl": 1027.3,
-    "surface_pressure": 873.0,
+    "cloud_cover": 0,
+    "pressure_msl": 1028.7,
+    "surface_pressure": 876.4,
     "wind_gusts_10m": 4.0,
-    "wind_direction_10m": 91,
-    "wind_speed_10m": 3.9
+    "wind_direction_10m": 81,
+    "wind_speed_10m": 2.9
   },
   "minutely_15_units": {
     "time": "iso8601",
@@ -62,44 +62,44 @@
   },
   "minutely_15": {
     "time": [
-      "2026-12-13T18:00",
-      "2026-12-13T18:15",
-      "2026-12-13T18:30",
-      "2026-12-13T18:45",
-      "2026-12-13T19:00",
-      "2026-12-13T19:15",
-      "2026-12-13T19:30",
-      "2026-12-13T19:45"
+      "2026-12-16T20:15",
+      "2026-12-16T20:30",
+      "2026-12-16T20:45",
+      "2026-12-16T21:00",
+      "2026-12-16T21:15",
+      "2026-12-16T21:30",
+      "2026-12-16T21:45",
+      "2026-12-16T22:00"
     ],
     "temperature_2m": [
-      26.2,
-      25.8,
-      25.4,
-      25.1,
-      24.8,
-      24.8,
-      24.8,
-      24.7
+      32.0,
+      32.2,
+      32.4,
+      32.6,
+      32.6,
+      32.6,
+      32.5,
+      32.2
     ],
     "relative_humidity_2m": [
-      55,
-      53,
-      51,
-      50,
-      49,
-      50,
-      52,
-      54
+      78,
+      78,
+      77,
+      76,
+      75,
+      75,
+      74,
+      74
     ],
     "dew_point_2m": [
-      12.2,
-      11.0,
-      9.7,
-      9.0,
-      8.3,
-      8.8,
-      9.7,
-      10.4
+      25.9,
+      26.1,
+      26.0,
+      25.8,
+      25.5,
+      25.5,
+      25.1,
+      24.8
     ],
     "precipitation": [
       0.0,
@@ -112,24 +112,24 @@
       0.0
     ],
     "apparent_temperature": [
-      18.3,
-      17.8,
-      17.5,
-      17.1,
-      16.9,
-      17.0,
-      17.3,
-      17.1
+      25.8,
+      25.8,
+      26.3,
+      26.6,
+      26.6,
+      26.6,
+      26.4,
+      25.9
     ],
     "direct_radiation": [
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0,
-      0.0
+      395.0,
+      383.0,
+      369.0,
+      350.0,
+      328.0,
+      304.0,
+      276.0,
+      246.0
     ],
     "snowfall_height": [
       null,
@@ -162,44 +162,44 @@
       0.0
     ],
     "wind_speed_10m": [
-      4.4,
-      4.5,
-      4.0,
-      4.2,
-      3.9,
-      3.8,
-      3.3,
+      3.6,
+      4.1,
+      3.4,
+      3.1,
+      2.9,
+      3.0,
+      3.1,
       3.6
     ],
     "wind_direction_10m": [
-      96,
-      101,
-      100,
-      97,
-      91,
-      84,
-      97,
-      124
+      92,
+      94,
+      92,
+      85,
+      81,
+      68,
+      60,
+      59
     ],
     "wind_gusts_10m": [
-      4.5,
+      4.9,
+      5.6,
       4.9,
       4.5,
-      4.3,
       4.0,
-      4.0,
-      3.6,
-      3.6
+      3.1,
+      3.1,
+      3.8
     ],
     "is_day": [
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0,
-      0
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
     ]
   },
   "hourly_units": {
@@ -227,68 +227,68 @@
   },
   "hourly": {
     "time": [
-      "2026-12-13T18:00",
-      "2026-12-13T19:00"
+      "2026-12-16T20:00",
+      "2026-12-16T21:00"
     ],
     "temperature_2m": [
-      26.2,
-      24.8
+      31.8,
+      32.6
     ],
     "relative_humidity_2m": [
-      55,
-      49
+      78,
+      76
     ],
     "dew_point_2m": [
-      12.2,
-      8.3
+      25.8,
+      25.8
     ],
     "precipitation": [
       0.0,
       0.0
     ],
     "precipitation_probability": [
-      2,
-      4
-    ],
-    "surface_pressure": [
-      875.2,
-      873.0
-    ],
-    "wind_speed_10m": [
-      4.4,
-      3.9
-    ],
-    "wind_direction_10m": [
-      96,
-      91
-    ],
-    "temperature_80m": [
-      26.5,
-      26.3
-    ],
-    "soil_temperature_0cm": [
-      30.8,
-      30.5
-    ],
-    "soil_moisture_0_to_1cm": [
-      0.418,
-      0.417
-    ],
-    "uv_index": [
-      0.0,
-      0.0
-    ],
-    "is_day": [
       0,
       0
     ],
+    "surface_pressure": [
+      875.1,
+      876.3
+    ],
+    "wind_speed_10m": [
+      3.9,
+      3.1
+    ],
+    "wind_direction_10m": [
+      91,
+      85
+    ],
+    "temperature_80m": [
+      32.4,
+      32.8
+    ],
+    "soil_temperature_0cm": [
+      38.5,
+      39.0
+    ],
+    "soil_moisture_0_to_1cm": [
+      0.436,
+      0.434
+    ],
+    "uv_index": [
+      2.8,
+      2.5
+    ],
+    "is_day": [
+      1,
+      1
+    ],
     "sunshine_duration": [
-      0.0,
-      0.0
+      3600.0,
+      3600.0
     ],
     "freezing_level_height": [
-      2657.48,
-      2263.78
+      4232.284,
+      4625.985
     ],
     "rain": [
       0.0,
@@ -303,12 +303,12 @@
       0.0
     ],
     "snow_depth": [
-      0.0,
-      0.0
+      0.197,
+      0.197
     ],
     "visibility": [
-      116141.736,
-      132874.016
+      66929.132,
+      69881.888
     ]
   }
 }

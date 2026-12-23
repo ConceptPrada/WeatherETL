@@ -1,139 +1,315 @@
 {
-  "city_code": "NYC",
-  "request_params": {
-    "latitude": "40.7608,40.7128",
-    "longitude": "-111.8911,-74.006",
-    "current": [
-      "temperature_2m",
-      "apparent_temperature",
-      "relative_humidity_2m",
-      "precipitation",
-      "weather_code",
-      "wind_speed_10m",
-      "is_day"
-    ],
-    "minutely_15": [
-      "temperature_2m",
-      "relative_humidity_2m",
-      "precipitation",
-      "rain",
-      "snowfall",
-      "wind_speed_10m",
-      "wind_gusts_10m",
-      "wind_direction_10m",
-      "is_day"
-    ],
-    "past_minutely_15": 4,
-    "forecast_minutely_15": 0,
-    "wind_speed_unit": "mph",
-    "temperature_unit": "fahrenheit",
-    "precipitation_unit": "inch",
-    "timezone": "GMT"
+  "latitude": 40.710335,
+  "longitude": -73.99308,
+  "generationtime_ms": 1.9345283508300781,
+  "utc_offset_seconds": 0,
+  "timezone": "GMT",
+  "timezone_abbreviation": "GMT",
+  "elevation": 32.0,
+  "location_id": 1,
+  "current_units": {
+    "time": "iso8601",
+    "interval": "seconds",
+    "temperature_2m": "\u00b0F",
+    "relative_humidity_2m": "%",
+    "apparent_temperature": "\u00b0F",
+    "is_day": "",
+    "precipitation": "inch",
+    "rain": "inch",
+    "showers": "inch",
+    "weather_code": "wmo code",
+    "snowfall": "inch",
+    "cloud_cover": "%",
+    "pressure_msl": "hPa",
+    "surface_pressure": "hPa",
+    "wind_gusts_10m": "mp/h",
+    "wind_direction_10m": "\u00b0",
+    "wind_speed_10m": "mp/h"
   },
-  "payload": {
-    "latitude": 40.710335,
-    "longitude": -73.99308,
-    "generationtime_ms": 0.7970333099365234,
-    "utc_offset_seconds": 0,
-    "timezone": "GMT",
-    "timezone_abbreviation": "GMT",
-    "elevation": 32.0,
-    "location_id": 1,
-    "current_units": {
-      "time": "iso8601",
-      "interval": "seconds",
-      "temperature_2m": "\u00b0F",
-      "apparent_temperature": "\u00b0F",
-      "relative_humidity_2m": "%",
-      "precipitation": "inch",
-      "weather_code": "wmo code",
-      "wind_speed_10m": "mp/h",
-      "is_day": ""
-    },
-    "current": {
-      "time": "2026-12-23T20:15",
-      "interval": 900,
-      "temperature_2m": 59.1,
-      "apparent_temperature": 52.3,
-      "relative_humidity_2m": 78,
-      "precipitation": 0.0,
-      "weather_code": 3,
-      "wind_speed_10m": 17.6,
-      "is_day": 1
-    },
-    "minutely_15_units": {
-      "time": "iso8601",
-      "temperature_2m": "\u00b0F",
-      "relative_humidity_2m": "%",
-      "precipitation": "inch",
-      "rain": "inch",
-      "snowfall": "inch",
-      "wind_speed_10m": "mp/h",
-      "wind_gusts_10m": "mp/h",
-      "wind_direction_10m": "\u00b0",
-      "is_day": ""
-    },
-    "minutely_15": {
-      "time": [
-        "2026-12-23T19:15",
-        "2026-12-23T19:30",
-        "2026-12-23T19:45",
-        "2026-12-23T20:00"
-      ],
-      "temperature_2m": [
-        60.2,
-        60.3,
-        60.1,
-        59.4
-      ],
-      "relative_humidity_2m": [
-        77,
-        77,
-        77,
-        77
-      ],
-      "precipitation": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "rain": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "snowfall": [
-        0.0,
-        0.0,
-        0.0,
-        0.0
-      ],
-      "wind_speed_10m": [
-        17.8,
-        17.8,
-        17.9,
-        17.2
-      ],
-      "wind_gusts_10m": [
-        41.2,
-        41.8,
-        38.7,
-        37.8
-      ],
-      "wind_direction_10m": [
-        164,
-        165,
-        163,
-        161
-      ],
-      "is_day": [
-        1,
-        1,
-        1,
-        1
-      ]
-    }
+  "current": {
+    "time": "2026-12-23T20:00",
+    "interval": 900,
+    "temperature_2m": 59.4,
+    "relative_humidity_2m": 77,
+    "apparent_temperature": 52.8,
+    "is_day": 1,
+    "precipitation": 0.0,
+    "rain": 0.0,
+    "showers": 0.0,
+    "weather_code": 3,
+    "snowfall": 0.0,
+    "cloud_cover": 100,
+    "pressure_msl": 1022.6,
+    "surface_pressure": 1018.7,
+    "wind_gusts_10m": 37.8,
+    "wind_direction_10m": 161,
+    "wind_speed_10m": 17.2
+  },
+  "minutely_15_units": {
+    "time": "iso8601",
+    "temperature_2m": "\u00b0F",
+    "relative_humidity_2m": "%",
+    "dew_point_2m": "\u00b0F",
+    "precipitation": "inch",
+    "apparent_temperature": "\u00b0F",
+    "direct_radiation": "W/m\u00b2",
+    "snowfall_height": "ft",
+    "snowfall": "inch",
+    "rain": "inch",
+    "wind_speed_10m": "mp/h",
+    "wind_direction_10m": "\u00b0",
+    "wind_gusts_10m": "mp/h",
+    "is_day": ""
+  },
+  "minutely_15": {
+    "time": [
+      "2026-12-23T19:00",
+      "2026-12-23T19:15",
+      "2026-12-23T19:30",
+      "2026-12-23T19:45",
+      "2026-12-23T20:00",
+      "2026-12-23T20:15",
+      "2026-12-23T20:30",
+      "2026-12-23T20:45"
+    ],
+    "temperature_2m": [
+      60.0,
+      60.2,
+      60.3,
+      60.1,
+      59.4,
+      59.1,
+      58.7,
+      58.0
+    ],
+    "relative_humidity_2m": [
+      77,
+      77,
+      77,
+      77,
+      77,
+      78,
+      78,
+      79
+    ],
+    "dew_point_2m": [
+      52.7,
+      53.0,
+      53.1,
+      52.9,
+      52.2,
+      52.2,
+      51.9,
+      51.5
+    ],
+    "precipitation": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "apparent_temperature": [
+      53.5,
+      53.6,
+      53.7,
+      53.5,
+      52.8,
+      52.3,
+      52.2,
+      51.5
+    ],
+    "direct_radiation": [
+      0.0,
+      142.0,
+      175.0,
+      134.0,
+      24.0,
+      13.0,
+      14.0,
+      8.0
+    ],
+    "snowfall_height": [
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null,
+      null
+    ],
+    "snowfall": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "rain": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wind_speed_10m": [
+      17.3,
+      17.8,
+      17.8,
+      17.9,
+      17.2,
+      17.6,
+      16.8,
+      16.5
+    ],
+    "wind_direction_10m": [
+      163,
+      164,
+      165,
+      163,
+      161,
+      159,
+      161,
+      159
+    ],
+    "wind_gusts_10m": [
+      37.8,
+      41.2,
+      41.8,
+      38.7,
+      37.8,
+      38.5,
+      37.8,
+      37.4
+    ],
+    "is_day": [
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1,
+      1
+    ]
+  },
+  "hourly_units": {
+    "time": "iso8601",
+    "temperature_2m": "\u00b0F",
+    "relative_humidity_2m": "%",
+    "dew_point_2m": "\u00b0F",
+    "precipitation": "inch",
+    "precipitation_probability": "%",
+    "surface_pressure": "hPa",
+    "wind_speed_10m": "mp/h",
+    "wind_direction_10m": "\u00b0",
+    "temperature_80m": "\u00b0F",
+    "soil_temperature_0cm": "\u00b0F",
+    "soil_moisture_0_to_1cm": "m\u00b3/m\u00b3",
+    "uv_index": "",
+    "is_day": "",
+    "sunshine_duration": "s",
+    "freezing_level_height": "ft",
+    "rain": "inch",
+    "snowfall": "inch",
+    "showers": "inch",
+    "snow_depth": "ft",
+    "visibility": "ft"
+  },
+  "hourly": {
+    "time": [
+      "2026-12-23T19:00",
+      "2026-12-23T20:00"
+    ],
+    "temperature_2m": [
+      60.0,
+      59.4
+    ],
+    "relative_humidity_2m": [
+      77,
+      77
+    ],
+    "dew_point_2m": [
+      52.7,
+      52.2
+    ],
+    "precipitation": [
+      0.0,
+      0.0
+    ],
+    "precipitation_probability": [
+      1,
+      1
+    ],
+    "surface_pressure": [
+      1018.9,
+      1018.7
+    ],
+    "wind_speed_10m": [
+      17.3,
+      17.2
+    ],
+    "wind_direction_10m": [
+      163,
+      161
+    ],
+    "temperature_80m": [
+      56.3,
+      56.8
+    ],
+    "soil_temperature_0cm": [
+      58.0,
+      57.2
+    ],
+    "soil_moisture_0_to_1cm": [
+      0.279,
+      0.278
+    ],
+    "uv_index": [
+      0.65,
+      0.55
+    ],
+    "is_day": [
+      1,
+      1
+    ],
+    "sunshine_duration": [
+      3600.0,
+      3600.0
+    ],
+    "freezing_level_height": [
+      8825.459,
+      9153.543
+    ],
+    "rain": [
+      0.0,
+      0.0
+    ],
+    "snowfall": [
+      0.0,
+      0.0
+    ],
+    "showers": [
+      0.0,
+      0.0
+    ],
+    "snow_depth": [
+      0.0,
+      0.0
+    ],
+    "visibility": [
+      65288.716,
+      64304.46
+    ]
   }
 }

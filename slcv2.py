@@ -1,59 +1,64 @@
 import json
+import requests
 import requests_cache
 from retry_requests import retry
 
-cache_session = requests_cache.CachedSession(".cache", expire_after=900)  # 15 min
+# Setup cache + retry (same as before, just applied to a plain requests session)
+cache_session = requests_cache.CachedSession('.cache', expire_after=3600)
 retry_session = retry(cache_session, retries=5, backoff_factor=0.2)
 
-CITIES = [
-    {"code": "SLC", "lat": 40.7608, "lon": -111.8911},
-    {"code": "NYC", "lat": 40.7128, "lon": -74.0060},
-]
+url = "https://api.open-meteo.com/v1/forecast"
 
 params = {
-    "latitude": ",".join(str(c["lat"]) for c in CITIES),
-    "longitude": ",".join(str(c["lon"]) for c in CITIES),
-    "current": [
-        "temperature_2m",
-        "apparent_temperature",
-        "relative_humidity_2m",
-        "precipitation",
-        "weather_code",
-        "wind_speed_10m",
-        "is_day",
-    ],
-    "minutely_15": [
-        "temperature_2m",
-        "relative_humidity_2m",
-        "precipitation",
-        "rain",
-        "snowfall",
-        "wind_speed_10m",
-        "wind_gusts_10m",
-        "wind_direction_10m",
-        "is_day",
-    ],
-    "past_minutely_15": 4,
-    "forecast_minutely_15": 0,  # avoid mixing forecasts into actuals unless modeled separately
+    "latitude": "40.7608,40.7128",
+    "longitude": "-111.8911,-74.0060",
+    "hourly": ["temperature_2m", "relative_humidity_2m", "dew_point_2m", "precipitation",
+               "precipitation_probability", "surface_pressure", "wind_speed_10m",
+               "wind_direction_10m", "temperature_80m", "soil_temperature_0cm",
+               "soil_moisture_0_to_1cm", "uv_index", "is_day", "sunshine_duration",
+               "freezing_level_height", "rain", "snowfall", "showers", "snow_depth", "visibility"],
+    "current": ["temperature_2m", "relative_humidity_2m", "apparent_temperature",
+                "is_day", "precipitation", "rain", "showers", "weather_code",
+                "snowfall", "cloud_cover", "pressure_msl", "surface_pressure",
+                "wind_gusts_10m", "wind_direction_10m", "wind_speed_10m"],
+    "minutely_15": ["temperature_2m", "relative_humidity_2m", "dew_point_2m",
+                    "precipitation", "apparent_temperature", "direct_radiation",
+                    "snowfall_height", "snowfall", "rain", "wind_speed_10m",
+                    "wind_direction_10m", "wind_gusts_10m", "is_day"],
+    "past_days": 1,
+    "forecast_days": 1,
     "wind_speed_unit": "mph",
+    "timezone": "GMT",
     "temperature_unit": "fahrenheit",
     "precipitation_unit": "inch",
-    "timezone": "GMT",
+    "forecast_hours": 1,
+    "past_hours": 1,
+    "forecast_minutely_15": 4,
+    "past_minutely_15": 4,
 }
 
-response = retry_session.get("https://api.open-meteo.com/v1/forecast", params=params, timeout=30)
+# requests handles list params (repeated keys) and comma-separated strings
+# just fine here — Open-Meteo accepts both forms.
+response = retry_session.get(url, params=params, timeout=30)
 response.raise_for_status()
 
 raw = response.json()
+
+# Open-Meteo returns a LIST when multiple locations are requested.
+# Always a list — even for one location — when lat/lon are comma-separated.
 if isinstance(raw, dict):
     raw = [raw]
 
-for city, payload in zip(CITIES, raw):
-    code = city["code"].lower()
-    out = {
-        "city_code": city["code"],
-        "request_params": params,
-        "payload": payload,
-    }
-    with open(f"raw_{code}.json", "w") as f:
-        json.dump(out, f, indent=2)
+for idx, payload in enumerate(raw):
+    city = "SLC" if idx == 0 else "NYC"
+    print(f"LOCATION {idx + 1} ({city})")
+    print(f"  keys: {list(payload.keys())}")
+    print(f"  latitude:  {payload.get('latitude')}")
+    print(f"  longitude: {payload.get('longitude')}")
+    print(f"  timezone:  {payload.get('timezone')}")
+
+    # Persist raw JSON to disk (this is your "landing zone")
+    with open(f"raw_{city.lower()}.json", "w") as f:
+        json.dump(payload, f, indent=2)
+
+    print(f"  wrote raw_{city.lower()}.json ({len(json.dumps(payload))} bytes)")
